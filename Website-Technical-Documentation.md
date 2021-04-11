@@ -1,5 +1,17 @@
+<div class="Header">
+  <div class="Header-item">
+    <a href="#" class="Header-link">Live Website</a>
+  </div>
+  <div class="Header-item">
+    <a href="#" class="Header-link">Main Repo</a>
+  </div> 
+</div>
+
 # Welcome to the Technical Documentation
 ***
+
+
+
 # Section One: Make a new page 
 
 # Section Two: Make a new page Make a new post 
