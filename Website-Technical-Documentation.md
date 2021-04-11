@@ -1,3 +1,6 @@
+<div class="text-white bg-blue mb-2">
+  .text-white on .bg-blue
+</div>
 # Welcome to the Technical Documentation
 ***
 # Section One: Make a new page 
