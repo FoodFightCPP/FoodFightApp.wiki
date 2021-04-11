@@ -13,6 +13,8 @@
 
 
 # Section One: Make a new page 
+Adding a new page in the Divi builder is quick and easy! 
+Select "Add New" from the page screen 
 
 # Section Two: Make a new page Make a new post 
 
