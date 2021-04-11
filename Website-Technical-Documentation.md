@@ -26,6 +26,7 @@ From the builder you will have the options to add, remove, and manipulate the bu
 For a detailed breakdown, visit the [Divi Builder](https://www.elegantthemes.com/documentation/divi/visual-builder/)
 
 # Section Two: Make a new post 
+![Posts](https://github.com/ChrisLehr5/HelloNmc/blob/master/Posts.PNG)
 
 
 # Section Three: Make a new page Adding tags 
