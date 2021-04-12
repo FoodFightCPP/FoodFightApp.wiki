@@ -29,7 +29,8 @@ For a detailed breakdown, visit the [Divi Builder](https://www.elegantthemes.com
 ![Posts](https://github.com/ChrisLehr5/HelloNmc/blob/master/Posts.PNG)
 
 
-# Section Three: Make a new page Adding tags 
+# Section Three: Make a new page Adding tags
+![tags](https://github.com/ChrisLehr5/HelloNmc/blob/master/tags.PNG)
 
 # Divi Links  
 
