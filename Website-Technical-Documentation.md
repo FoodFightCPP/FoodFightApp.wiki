@@ -30,6 +30,11 @@ For a detailed breakdown, visit the [Divi Builder](https://www.elegantthemes.com
 
 
 # Section Three: Make a new page Adding tags
+Adding tags will help locate the pages you want inside the document repo after they have been added to the category getting pulled in.
+
+What's the difference? 
+It's helpful to think of a book! Categories are <strong>Chapters</strong> and tags are <strong>indexes</strong>
+  
 ![tags](https://github.com/ChrisLehr5/HelloNmc/blob/master/tags.PNG)
 
 # Divi Links  
@@ -37,6 +42,7 @@ For a detailed breakdown, visit the [Divi Builder](https://www.elegantthemes.com
 https://www.elegantthemes.com/documentation/divi/visual-builder/
 https://www.elegantthemes.com/documentation/divi/
 https://www.elegantthemes.com/documentation/divi/basics/
+https://www.elegantthemes.com/blog/tips-tricks/best-practices-for-using-categories-and-tags-in-wordpress
 
 # Wordpress Links
 https://wordpress.org/
