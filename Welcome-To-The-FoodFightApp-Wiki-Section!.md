@@ -10,4 +10,4 @@ Enclosed you will find the technical documentation for both the mobile app and t
 
 For user specific documentation for the mobile app prototype, please visit our website's [documentation repository](https://foodfight.live/faq/) <br>
 
-For any outstanding questions or inquires, please contact us direct [here](hello@foodfight.live)
+For any outstanding questions or inquires, please contact us direct [here](mailto:hello@foodfight.live)
