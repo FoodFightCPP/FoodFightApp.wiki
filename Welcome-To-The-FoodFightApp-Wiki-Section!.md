@@ -4,7 +4,7 @@
   </div> 
 </div>
 
-# Welcome to the FoodFightApp wiki section!
+#Technical Documentation 
 ***
 Enclosed you will find the technical documentation for both the mobile app and the website built with WordPress/Divi.
 
