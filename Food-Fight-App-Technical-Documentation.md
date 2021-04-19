@@ -1,4 +1,14 @@
 # FoodFight Technical Documentation
+
+## Technology Used/Required Skills
+* Xamarin
+* Prism
+* Dependency Injection/Constructor Injection
+* MVVM Framework
+* Git and GitHub
+* C# and ASP.NET Core (Web API)
+* JSON Serialize and Deserialize 
+
 ## Getting Started
 The first step in working with FoodFight and creating more features is to download the code that you are going to be working with.
 To download the code, head over to the FoodFightApp repository and download the code to your favorite IDE anyway that you would like
