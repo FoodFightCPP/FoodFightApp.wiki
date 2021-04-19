@@ -11,6 +11,7 @@ Welcome to the Food Fight APP technical documentation. This page is dedicated to
 * Git and GitHub - [Git Handbook/GitHub Guide](https://guides.github.com/introduction/git-handbook/)
 * C# and ASP.NET Core (Web API) - [Web API Documentation](https://dotnet.microsoft.com/apps/aspnet/apis)
 * JSON Serialize and Deserialize - [NewtonSoft Json.Net Documentation](https://www.newtonsoft.com/json/help/html/Introduction.htm)
+* Syncfusion - [Syncfusion Documentation](https://help.syncfusion.com/xamarin/introduction/overview)
 
 **IMPORTANT**
 
