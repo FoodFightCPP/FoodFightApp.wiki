@@ -1,5 +1,7 @@
 # FoodFight Technical Documentation
 
+Welcome to the Food Fight APP technical documentation. This page is dedicated to showing you the basic steps required to create and collaborate on this project! In order to be successful, you will need to have a basic understanding of the technology and skills listed below in the next section. I have also included links to various documentation pages for the technologies that we are using to help give you a more in depth look at what you can do and how you can do it. 
+
 ## Technology Used/Required Skills
 * Xamarin
 * Prism
