@@ -146,4 +146,6 @@ Implementation
 
 ![](https://github.com/petersteele111/FFTechDocImages/blob/main/Service.png)
 
+## Conclusion
+That about wraps this technical document up. More will be added later as additional features or technologies are used. For now though, this should be more than enough to get you started developing with FoodFight. Thank you for your interest in working with us and we hope this guide was useful!
 
