@@ -54,4 +54,12 @@ Make sure to inject the NavigationService into the constructor and set a proper 
 * OnNavigatedFrom()
 * Destroy()
 
-You can read more about what these methods do and how they are triggered through the official Prism Documentation
+You can read more about what these methods do and how they are triggered through the official Prism Documentation. Another thing to note with View Models is that you will want to use INotifyPropertyChanged and this is handled through Prism inside of your Properties as such:
+
+`set => SetProperty(ref yourFieldName, value);`
+
+## Creating a new Interface and Implementation for services
+
+So to create new services for use with Dependency Injection you will need to create an interface in the FoodFight.Domain/Services folder and a new implementation of that interface in the FoodFight.DAL/Services folder. There are many great tutorials on how to do this, but feel free to look at some of the ones we have in the project to give you an idea of how they work. Make sure to register these with the Dependency Injection container in the App.Xaml.cs file located in the shared code inside of the FoodFight root project. Once this is done, you can now use constructor injection to utilize those services throughout the application. Some examples of usage include repositories, API services, account services, etc. 
+
+
