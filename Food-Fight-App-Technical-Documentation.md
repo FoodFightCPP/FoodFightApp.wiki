@@ -11,6 +11,9 @@ Welcome to the Food Fight APP technical documentation. This page is dedicated to
 * C# and ASP.NET Core (Web API) - [Web API Documentation](https://dotnet.microsoft.com/apps/aspnet/apis)
 * JSON Serialize and Deserialize - [NewtonSoft Json.Net Documentation](https://www.newtonsoft.com/json/help/html/Introduction.htm)
 
+**IMPORTANT**
+Make sure to download and install the Prism Template Pack in order to have the ability to use Prism Template pages when creating new Views and ViewModels. Without this pack, you will have to manually wire everything yourself, and while not difficult to do, this guide does NOT teach you all of the steps to do this. You can download the Prism Template Pack from here: [Prism Template Pack](https://marketplace.visualstudio.com/items?itemName=BrianLagunas.PrismTemplatePack)
+
 ## Getting Started
 The first step in working with FoodFight and creating more features is to download the code that you are going to be working with.
 To download the code, head over to the FoodFightApp repository and download the code to your favorite IDE anyway that you would like
