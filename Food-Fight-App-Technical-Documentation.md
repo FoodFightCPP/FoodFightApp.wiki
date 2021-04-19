@@ -44,6 +44,17 @@ To create a new View and ViewModel, it is actually quite simple thanks to Prism!
 Navigate to where you see "Prism" and select one of the predefined pages that Prism has available. In this instance, we will use a ContentPage.
 Once you have named this page and added it, Visual Studio will create two files. One will be a View and the other will be a ViewModel. It should also auto-register your View and ViewModel in the Registry Container as well. This is all thanks to Prism and just takes some of the manual steps out of the process for us. 
 
+Step 1:
+
+![](https://github.com/petersteele111/FFTechDocImages/blob/main/Add.png)
+
+Step 2: 
+
+![](https://github.com/petersteele111/FFTechDocImages/blob/main/new%20item.png)
+
+Step 3: 
+
+![](https://github.com/petersteele111/FFTechDocImages/blob/main/Prism%20Page.png)
 ## Coding up your new View
 In order to add anything to the view itself, we will need to work with XAML. There are plenty of great tutorials out there for XAML and Xamarin, so I won't go into too much detail here. Basically one caveat you need to be aware of is that with Xamarin, you can only have one root container for the entire page. This can be a Grid, StackLayout, Frame, etc. You can nest as many of these containers inside of one another as needed to get the layout you want, but you CANNOT just have multiple StackLayout's for example on one page without them being nest or inside of another root container. Now code the view how you want, adding in Data Binding and Commands as needed. 
 
@@ -62,18 +73,39 @@ So a couple of important steps here with the View Models in order to get them wo
 //Stuff goes here
 }`
 
-Make sure to inject the NavigationService into the constructor and set a proper Field for it as well. This can be ReadOnly and is required by Prism in order to handle proper navigation of the application. It also gives you access to four methods from the inherited ViewModelBase called:
+Constructor
+
+![](https://github.com/petersteele111/FFTechDocImages/blob/main/Constructor.png)
+
+
+Make sure to inject the NavigationService into the constructor. This also gives you access to four methods from the inherited ViewModelBase called:
 * Initialize()
 * OnNavigatedTo()
 * OnNavigatedFrom()
 * Destroy()
 
+View Model Base
+
+![](https://github.com/petersteele111/FFTechDocImages/blob/main/ViewModelBase.png)
+
 You can read more about what these methods do and how they are triggered through the official Prism Documentation. Another thing to note with View Models is that you will want to use INotifyPropertyChanged and this is handled through Prism inside of your Properties as such:
 
 `set => SetProperty(ref yourFieldName, value);`
 
+Properties
+
+![](https://github.com/petersteele111/FFTechDocImages/blob/main/Properties.png)
+
 ## Creating a new Interface and Implementation for services
 
 So to create new services for use with Dependency Injection you will need to create an interface in the FoodFight.Domain/Services folder and a new implementation of that interface in the FoodFight.DAL/Services folder. There are many great tutorials on how to do this, but feel free to look at some of the ones we have in the project to give you an idea of how they work. Make sure to register these with the Dependency Injection container in the App.Xaml.cs file located in the shared code inside of the FoodFight root project. Once this is done, you can now use constructor injection to utilize those services throughout the application. Some examples of usage include repositories, API services, account services, etc. 
+
+Interface
+
+![](https://github.com/petersteele111/FFTechDocImages/blob/main/Interface.png)
+
+Implementation
+
+![](https://github.com/petersteele111/FFTechDocImages/blob/main/Service.png)
 
 
