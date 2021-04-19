@@ -25,6 +25,8 @@ The project structure for the FoodFightApp is as follows. There are 4 projects t
 * The next project is called "FoodFight.DAL". This is the Data Access Layer and is where the code lives for connecting to the Web API (mostly just services at this point). 
 * The final project is named "FoodFight.Domain" and this is where the models for the web API live, along with the interfaces that the DAL layer uses to create implementations of these interfaces.
 
+
+
 ### Important Files/Folders
 There are a few important files to keep in mind when working with this project and Xamarin Forms in general. 
 * App.xaml and App.Xaml.cs - These are the root of the shared code and the entrance into the project. This is also where any Resource Dictionaries are merged along with the Dependency Injection Container and where the Services Registration occur. 
