@@ -52,6 +52,8 @@ There are a few important files to keep in mind when working with this project a
 That about covers the most important files and folders in the project, in the next section, lets dive in and start building new content!
 
 ## Creating a new View and ViewModel
+**NOTE: You MUST download the Prism Template Pack in order for this part to work!**
+
 To create a new View and ViewModel, it is actually quite simple thanks to Prism! You will need to to right click and go to "new" on the views folder. 
 Navigate to where you see "Prism" and select one of the predefined pages that Prism has available. In this instance, we will use a ContentPage.
 Once you have named this page and added it, Visual Studio will create two files. One will be a View and the other will be a ViewModel. It should also auto-register your View and ViewModel in the Registry Container as well. This is all thanks to Prism and just takes some of the manual steps out of the process for us. 
