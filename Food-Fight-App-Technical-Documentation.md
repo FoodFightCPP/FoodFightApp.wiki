@@ -72,6 +72,10 @@ Step 3:
 ## Coding up your new View
 In order to add anything to the view itself, we will need to work with XAML. There are plenty of great tutorials out there for XAML and Xamarin, so I won't go into too much detail here. Basically one caveat you need to be aware of is that with Xamarin, you can only have one root container for the entire page. This can be a Grid, StackLayout, Frame, etc. You can nest as many of these containers inside of one another as needed to get the layout you want, but you CANNOT just have multiple StackLayout's for example on one page without them being nest or inside of another root container. Now code the view how you want, adding in Data Binding and Commands as needed. 
 
+XAML
+
+![](https://github.com/petersteele111/FFTechDocImages/blob/main/xaml.png)
+
 ## Coding up your new View Model
 So with the View Models, we are using an MVVM pattern and as such, you will not be using the code behind of the Views themselves to handle button Commands and the like. There are 5 major areas of a View Model that we utilize. These are as follows:
 * Fields - backing fields used for properties for Data Binding 
