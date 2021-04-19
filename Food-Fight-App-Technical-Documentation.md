@@ -12,6 +12,7 @@ Welcome to the Food Fight APP technical documentation. This page is dedicated to
 * JSON Serialize and Deserialize - [NewtonSoft Json.Net Documentation](https://www.newtonsoft.com/json/help/html/Introduction.htm)
 
 **IMPORTANT**
+
 Make sure to download and install the Prism Template Pack in order to have the ability to use Prism Template pages when creating new Views and ViewModels. Without this pack, you will have to manually wire everything yourself, and while not difficult to do, this guide does NOT teach you all of the steps to do this. You can download the Prism Template Pack from here: [Prism Template Pack](https://marketplace.visualstudio.com/items?itemName=BrianLagunas.PrismTemplatePack)
 
 ## Getting Started
