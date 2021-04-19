@@ -5,11 +5,11 @@ Welcome to the Food Fight APP technical documentation. This page is dedicated to
 ## Technology Used/Required Skills
 * Xamarin - [Xamarin Documentation](https://docs.microsoft.com/en-us/xamarin/)
 * Prism - [Prism Dosumentation](https://prismlibrary.com/docs/)
-* Dependency Injection/Constructor Injection
+* Dependency Injection/Constructor Injection - [Prism Dependency Injection Guide](https://prismlibrary.com/docs/dependency-injection/index.html)
 * MVVM Framework - [MVVM Explanation](https://www.wintellect.com/model-view-viewmodel-mvvm-explained/)
 * Git and GitHub - [Git Handbook/GitHub Guide](https://guides.github.com/introduction/git-handbook/)
 * C# and ASP.NET Core (Web API) - [Web API Documentation](https://dotnet.microsoft.com/apps/aspnet/apis)
-* JSON Serialize and Deserialize - [NewtonSoft Json.Net Documentation](https://www.newtonsoft.com/json)
+* JSON Serialize and Deserialize - [NewtonSoft Json.Net Documentation](https://www.newtonsoft.com/json/help/html/Introduction.htm)
 
 ## Getting Started
 The first step in working with FoodFight and creating more features is to download the code that you are going to be working with.
