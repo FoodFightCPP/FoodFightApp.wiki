@@ -1,6 +1,57 @@
-Blah jajaja
-# Welcome to the Technical Documentation
-## Test
-asdloknasldknasldknaslkdnalskdnalksdnlaksndalksdn
-***
-# This is another Section
+# FoodFight Technical Documentation
+## Getting Started
+The first step in working with FoodFight and creating more features is to download the code that you are going to be working with.
+To download the code, head over to the FoodFightApp repository and download the code to your favorite IDE anyway that you would like
+
+Next, open the FoodFight.sln file to load the project in the IDE
+Make sure NOT to update any packages as they are set currently to what will work nicely together. If updates are available in the future, we will post them here on GitHub and what versions to update to inside of the NuGet Package Manager. For example, Prism 8 has a serious navigation bug with tabbed pages that has not had a fix released yet. This is why Prism 7 is currently in use, despite the NuGet Package Manager stating an update is available.
+
+## Project Structure
+The project structure for the FoodFightApp is as follows. There are 4 projects total inside of the solution file. 
+* The first project titled "FoodFight" is the shared code used by Android and iOS. 
+* The second project is called "FoodFight.Android". This is where the Android specific code lives and is the main startup project. 
+* The next project is called "FoodFight.DAL". This is the Data Access Layer and is where the code lives for connecting to the Web API (mostly just services at this point). 
+* The final project is named "FoodFight.Domain" and this is where the models for the web API live, along with the interfaces that the DAL layer uses to create implementations of these interfaces.
+
+### Important Files/Folders
+There are a few important files to keep in mind when working with this project and Xamarin Forms in general. 
+* App.xaml and App.Xaml.cs - These are the root of the shared code and the entrance into the project. This is also where any Resource Dictionaries are merged along with the Dependency Injection Container and where the Services Registration occur. 
+* Views - This is the folder that houses the front facing views for the application (We DO NOT use code behind on any of our views)
+* ViewModels - This is the folder that houses the viewmodels that handles data binding and business logic for the application
+* FoodFight.Android/MainActivity.cs - This is the Main Activity for the native Android code. DO NOT add anything to this file unless you know what you are doing
+* FoodFight.Android/Resources - This is the folder that contains all of the assets used in the application such as images, splash screen icon, etc. 
+* FoodFight.DAL/Services - This folder holds the implementations of the interfaces that are defined in the Domain Project
+* FoodFight.Domain/Models - This folder holds the models needed to grab data from the various Web API's that we use
+* FoodFight.Domain/Services - This folder holds the interfaces that we define for repo's, API calls, etc. 
+That about covers the most important files and folders in the project, in the next section, lets dive in and start building new content!
+
+## Creating a new View and ViewModel
+To create a new View and ViewModel, it is actually quite simple thanks to Prism! You will need to to right click and go to "new" on the views folder. 
+Navigate to where you see "Prism" and select one of the predefined pages that Prism has available. In this instance, we will use a ContentPage.
+Once you have named this page and added it, Visual Studio will create two files. One will be a View and the other will be a ViewModel. It should also auto-register your View and ViewModel in the Registry Container as well. This is all thanks to Prism and just takes some of the manual steps out of the process for us. 
+
+## Coding up your new View
+In order to add anything to the view itself, we will need to work with XAML. There are plenty of great tutorials out there for XAML and Xamarin, so I won't go into too much detail here. Basically one caveat you need to be aware of is that with Xamarin, you can only have one root container for the entire page. This can be a Grid, StackLayout, Frame, etc. You can nest as many of these containers inside of one another as needed to get the layout you want, but you CANNOT just have multiple StackLayout's for example on one page without them being nest or inside of another root container. Now code the view how you want, adding in Data Binding and Commands as needed. 
+
+## Coding up your new View Model
+So with the View Models, we are using an MVVM pattern and as such, you will not be using the code behind of the Views themselves to handle button Commands and the like. There are 5 major areas of a View Model that we utilize. These are as follows:
+* Fields - backing fields used for properties for Data Binding 
+* Properties - These are public properties for Data Binding and also implement the INotifyChanged interface
+* Delegates - This is where you define your delegate commands for Commands and CommandParameters in Prism
+* Constructor - This is the constructor used to initialize anything for the View Model such as repos, delegate commands, or any other service you might need with Constructor Injection
+* Methods - This is where you create the logic for the view model with various methods. You may wish to split these out to a separate business logic layer, though we have not done that in this application to date. 
+
+So a couple of important steps here with the View Models in order to get them working correctly with Prism. First, change the default inheritance from BindableBase to ViewModelBase. This means your constructor will also need to change to something like this: 
+
+`public MyViewModel() : base(navigationService) 
+{
+//Stuff goes here
+}`
+
+Make sure to inject the NavigationService into the constructor and set a proper Field for it as well. This can be ReadOnly and is required by Prism in order to handle proper navigation of the application. It also gives you access to four methods from the inherited ViewModelBase called:
+* Initialize()
+* OnNavigatedTo()
+* OnNavigatedFrom()
+* Destroy()
+
+You can read more about what these methods do and how they are triggered through the official Prism Documentation
