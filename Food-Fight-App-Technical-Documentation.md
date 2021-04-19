@@ -26,6 +26,10 @@ To download the code, head over to the FoodFightApp repository and download the 
 Next, open the FoodFight.sln file to load the project in the IDE
 Make sure NOT to update any packages as they are set currently to what will work nicely together. If updates are available in the future, we will post them here on GitHub and what versions to update to inside of the NuGet Package Manager. For example, Prism 8 has a serious navigation bug with tabbed pages that has not had a fix released yet. This is why Prism 7 is currently in use, despite the NuGet Package Manager stating an update is available.
 
+Current Package Versions
+
+![](https://github.com/petersteele111/FFTechDocImages/blob/main/Package%20Versions.png)
+
 ## Project Structure
 The project structure for the FoodFightApp is as follows. There are 4 projects total inside of the solution file. 
 * The first project titled "FoodFight" is the shared code used by Android and iOS. 
