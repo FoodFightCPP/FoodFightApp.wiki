@@ -66,6 +66,26 @@ So with the View Models, we are using an MVVM pattern and as such, you will not 
 * Constructor - This is the constructor used to initialize anything for the View Model such as repos, delegate commands, or any other service you might need with Constructor Injection
 * Methods - This is where you create the logic for the view model with various methods. You may wish to split these out to a separate business logic layer, though we have not done that in this application to date. 
 
+Fields
+
+![](https://github.com/petersteele111/FFTechDocImages/blob/main/Fields.png)
+
+Properties
+
+![](https://github.com/petersteele111/FFTechDocImages/blob/main/Properties.png)
+
+Delegates
+
+![](https://github.com/petersteele111/FFTechDocImages/blob/main/Delegate.png)
+
+Constructor
+
+![](https://github.com/petersteele111/FFTechDocImages/blob/main/Constructor.png)
+
+Methods
+
+![](https://github.com/petersteele111/FFTechDocImages/blob/main/Methods.png)
+
 So a couple of important steps here with the View Models in order to get them working correctly with Prism. First, change the default inheritance from BindableBase to ViewModelBase. This means your constructor will also need to change to something like this: 
 
 `public MyViewModel() : base(navigationService) 
